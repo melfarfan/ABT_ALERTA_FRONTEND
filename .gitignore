@@ -1,0 +1,14 @@
+# Dependencias y build
+node_modules/
+build/
+dist/
+
+# Entorno local
+.env.local
+.env.*.local
+
+# Logs e IDE
+npm-debug.log*
+.idea/
+.vscode/
+*.local
